@@ -1,0 +1,70 @@
+{
+  "game": "Blind Crest",
+  "creator": "@zavrenn (Mohamed)",
+  "license": "MIT",
+  "engine": "Three.js + WebGL 2",
+  "referenceGuide": "https://meridiandrive.org/blind-crest",
+  "courseLengthKm": 1.87,
+  "inspiration": "Isle of Man TT country-to-coast stone-wall road course",
+  "raceFormat": {
+    "startType": "Rolling Start",
+    "playerStartPosition": "P4",
+    "launchSpeedKmh": 217,
+    "targetFullRunSeconds": 30,
+    "targetPracticeBendSeconds": 10,
+    "aiRivals": [
+      {
+        "number": 27,
+        "livery": "Red"
+      },
+      {
+        "number": 8,
+        "livery": "Orange"
+      },
+      {
+        "number": 64,
+        "livery": "Teal"
+      }
+    ]
+  },
+  "steeringArchitecture": {
+    "throttle": "W (or Gamepad RT)",
+    "brake": "S (or Gamepad LT)",
+    "fullSteer": "A / D (or Left Stick)",
+    "fineSteerAt215PlusKmh": "Q / E",
+    "practiceBendShortcut": "B",
+    "toggleHud": "H"
+  },
+  "brakingTelemetry": [
+    {
+      "sector": 1,
+      "marker": "0.0 km Stone Village",
+      "targetSpeedKmh": "215-225",
+      "input": "Hold W in slipstream; use Q/E micro-steer only"
+    },
+    {
+      "sector": 2,
+      "marker": "150 m Board",
+      "targetSpeedKmh": "210",
+      "input": "Prepare to roll off throttle approaching coastal crest"
+    },
+    {
+      "sector": 3,
+      "marker": "100 m Board",
+      "targetSpeedKmh": "150-160",
+      "input": "Brake upright in a straight line with S before turn-in"
+    },
+    {
+      "sector": 4,
+      "marker": "Yellow Chevrons (Blind Crest)",
+      "targetSpeedKmh": "155-165",
+      "input": "Commit to smooth right lean (D), leave 1 bike width for #27"
+    },
+    {
+      "sector": 5,
+      "marker": "1.87 km Coastal Finish",
+      "targetSpeedKmh": "220+",
+      "input": "Straighten bars and pin full throttle to finish P1"
+    }
+  ]
+}
