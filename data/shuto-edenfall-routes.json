@@ -1,0 +1,114 @@
+{
+  "game": "SHUTO / EDENFALL",
+  "creator": "Token Gremlin",
+  "engine": "Three.js + WebGL 2 / WebGPU (~10 MB single-file 120Hz build)",
+  "referenceGuide": "https://meridiandrive.org/shuto-edenfall",
+  "vehicles": [
+    {
+      "id": "akari-r",
+      "name": "Akari R",
+      "archetype": "Agile JDM sports coupe",
+      "liveSwapKey": "G"
+    },
+    {
+      "id": "kai-gt",
+      "name": "Kai GT",
+      "archetype": "High-speed grand tourer",
+      "liveSwapKey": "G"
+    }
+  ],
+  "paintFinishes": [
+    "Solar",
+    "Glacier",
+    "Vermilion",
+    "Aegean",
+    "Carbon",
+    "Jade"
+  ],
+  "districts": [
+    {
+      "en": "Aoba",
+      "jp": "青葉",
+      "landmarks": [
+        "Neon expressway interchanges",
+        "Elevated city corridors"
+      ]
+    },
+    {
+      "en": "Minato",
+      "jp": "港",
+      "landmarks": [
+        "Harbor highway connectors",
+        "Rain-slicked kanji boulevards"
+      ]
+    },
+    {
+      "en": "Bayside",
+      "jp": "臨海",
+      "landmarks": [
+        "32-car observation wheel",
+        "Sweeping waterfront ramps"
+      ]
+    },
+    {
+      "en": "Sakuragi",
+      "jp": "桜木",
+      "landmarks": [
+        "Cherry blossom avenues",
+        "Cascading urban waterfalls & skyline dragons"
+      ]
+    }
+  ],
+  "pitLaneEvents": [
+    {
+      "slot": 1,
+      "name": "Neon Sprint",
+      "tier": "Rookie",
+      "rivals": 3,
+      "profile": "Introductory central neon intersection sprint"
+    },
+    {
+      "slot": 2,
+      "name": "Tower Run",
+      "tier": "Club",
+      "rivals": 3,
+      "profile": "Technical elevated corridors & 90-degree turns toward skyline tower"
+    },
+    {
+      "slot": 3,
+      "name": "Outer Loop",
+      "tier": "Pro",
+      "rivals": 3,
+      "profile": "High-speed perimeter expressway & waterfront ramps"
+    },
+    {
+      "slot": 4,
+      "name": "Shio Circuit",
+      "tier": "Endurance",
+      "rivals": 3,
+      "profile": "Full 4-district midnight highway endurance loop"
+    }
+  ],
+  "cameras": [
+    "Chase",
+    "Low chase",
+    "Bonnet",
+    "Cockpit",
+    "Wide",
+    "Driver cam"
+  ],
+  "shutoStudioKeys": {
+    "openStudio": "I",
+    "freeMove": "WASD",
+    "altitude": "Q / E",
+    "fastCamera": "Shift",
+    "zoom": "Z / X or Mouse Wheel",
+    "aperture": "B",
+    "exposure": "+ / -",
+    "toggleUi": "H",
+    "resetFraming": "R",
+    "exportPng": "U",
+    "cityFlightDrone": "J",
+    "aiShowrunDemo": "Y"
+  }
+}
