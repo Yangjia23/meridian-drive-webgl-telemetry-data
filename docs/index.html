@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Three.js &amp; WebGL 2 Browser Driving Telemetry Reference — Kitano, Shuto Edenfall &amp; Blind Crest</title>
+  <meta name="description" content="Open MIT JSON reference covering Meridian (Kitano Drive) 7-depot weather wetness physics, Shuto Edenfall 120Hz WebGPU circuits, and Blind Crest 1.87km TT motorcycle braking markers.">
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+    body { max-width: 880px; margin: 0 auto; padding: 2.5rem 1.25rem; }
+    h1, h2, h3 { line-height: 1.25; }
+    table { width: 100%; border-collapse: collapse; margin: 1.25rem 0; font-size: 0.95rem; }
+    th, td { border: 1px solid rgba(128,128,128,0.3); padding: 0.55rem 0.75rem; text-align: left; }
+    code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+    pre { padding: 1rem; border-radius: 8px; background: rgba(128,128,128,0.12); overflow-x: auto; }
+    .meta { opacity: 0.8; font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="meta">MIT Open Data · Three.js / WebGL 2 / WebGPU Browser Driving Benchmarks</p>
+    <h1>WebGL 2 &amp; WebGPU Driving Telemetry Reference</h1>
+    <p>Structured physics, circuit, and input telemetry across three zero-install 3D browser builds: <strong>Meridian — Kitano Drive</strong> (<a href="https://meridiandrive.org/">Meridian Drive</a>), Token Gremlin's cyber-Tokyo racer (<a href="https://meridiandrive.org/shuto-edenfall">Shuto Edenfall</a>), and Mohamed's 1.87 km first-person TT superbike sprint (<a href="https://meridiandrive.org/blind-crest">Blind Crest</a>).</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>1. Meridian — Kitano Drive: 6 Weather Wetness &amp; Reflection Profiles</h2>
+      <p>In MORAX's BMW M8 open-valley sandbox (<a href="https://meridiandrive.org/">play Meridian Drive online</a>), toggling weather in <code>Погода</code> adjusts surface wetness (<code>wet</code>), planar reflection shader cost, and automatic headlights across all 7 Kitano &amp; Kasumi Valley depots (Aoyama Farm, Kasumi Valley, Northern Highway, East Line, Kitano Center, Shinmachi, and Asahi Pass).</p>
+      <table>
+        <thead>
+          <tr><th>Russian Label</th><th>English Preset</th><th>Asphalt Wetness</th><th>Auto Headlights</th><th>GPU Reflection Load</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>Ясно</code></td><td>Clear</td><td>0.09</td><td>No</td><td>Low</td></tr>
+          <tr><td><code>Закат</code></td><td>Sunset</td><td>0.12</td><td>No</td><td>Medium</td></tr>
+          <tr><td><code>Туман</code></td><td>Fog</td><td>0.25</td><td>Yes</td><td>Medium</td></tr>
+          <tr><td><code>Синий час</code></td><td>Blue Hour</td><td>0.30</td><td>Yes</td><td>Medium</td></tr>
+          <tr><td><code>После дождя</code></td><td>After Rain</td><td>0.68</td><td>No</td><td>High</td></tr>
+          <tr><td><code>Ливень</code></td><td>Downpour</td><td>1.00</td><td>Yes</td><td>Very High</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>2. SHUTO / EDENFALL: 4 Cyber-Tokyo Pit Lane Circuits &amp; Studio Controls</h2>
+      <p>Bundled in a ~10 MB single-file WebGL 2 / WebGPU build, <a href="https://meridiandrive.org/shuto-edenfall">Shuto Edenfall 3D Tokyo Street Racing</a> features live vehicle switching (<code>G</code>) between the <strong>Akari R</strong> and <strong>Kai GT</strong>, 6 paint finishes (<code>V</code>), 6 cameras (<code>C</code>), and a 13-key <strong>SHUTO Studio</strong> photo mode (<code>I</code> to freeze, <code>U</code> to export PNG):</p>
+      <table>
+        <thead>
+          <tr><th>Slot</th><th>Pit Lane Event</th><th>Difficulty</th><th>District &amp; Route Characteristics</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>01</td><td>Neon Sprint</td><td>Rookie</td><td>Central neon intersections; ideal for dialing in Spacebar handbrake drifts</td></tr>
+          <tr><td>02</td><td>Tower Run</td><td>Club</td><td>Elevated highway corridors and tight 90-degree turns toward the skyline tower</td></tr>
+          <tr><td>03</td><td>Outer Loop</td><td>Pro</td><td>High-speed perimeter expressway and sweeping Bayside waterfront ramps</td></tr>
+          <tr><td>04</td><td>Shio Circuit</td><td>Endurance</td><td>Full 4-district midnight highway endurance loop (Aoba, Minato, Bayside, Sakuragi)</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Blind Crest: 1.87 km TT Superbike Braking &amp; Fine-Steer Telemetry</h2>
+      <p>Built by <code>@zavrenn</code> under the MIT license, the <a href="https://meridiandrive.org/blind-crest">Blind Crest 3D motorcycle browser game</a> launches from P4 at 217 km/h behind AI riders <code>#27</code> (Red), <code>#8</code> (Orange), and <code>#64</code> (Teal). Keyboard riders pair full lean (<code>A</code>/<code>D</code>) with high-speed micro-steer (<code>Q</code>/<code>E</code>) and drill the cliffside corner via <strong>Practice Bend</strong> (<code>B</code>):</p>
+      <table>
+        <thead>
+          <tr><th>Course Marker</th><th>Target Speed</th><th>Recommended Rider Input</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>0.0 km Stone Village</td><td>215–225 km/h</td><td>Hold <code>W</code> in the slipstream; use <code>Q</code>/<code>E</code> fine-steer between stone walls</td></tr>
+          <tr><td>150 m Distance Board</td><td>~210 km/h</td><td>Prepare to roll off throttle approaching the coastal crest</td></tr>
+          <tr><td>100 m Braking Board</td><td>150–160 km/h</td><td>Brake upright in a straight line (<code>S</code> or <code>LT</code>) before turn-in</td></tr>
+          <tr><td>Yellow Chevrons</td><td>155–165 km/h</td><td>Commit to smooth right lean (<code>D</code>), leaving one bike width for rival #27</td></tr>
+          <tr><td>1.87 km Finish</td><td>220+ km/h</td><td>Straighten bars on exit and pin full throttle for a sub-30s run</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p class="meta">Raw JSON datasets &amp; MIT source: <a href="https://github.com/Yangjia23/meridian-drive-webgl-telemetry-data">github.com/Yangjia23/meridian-drive-webgl-telemetry-data</a></p>
+  </footer>
+</body>
+</html>
