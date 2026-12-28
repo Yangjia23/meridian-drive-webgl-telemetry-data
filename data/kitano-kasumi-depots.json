@@ -1,0 +1,116 @@
+{
+  "game": "Meridian — Kitano Drive",
+  "creator": "MORAX",
+  "engine": "Three.js + WebGL 2",
+  "playablePortal": "https://meridiandrive.org/",
+  "vehicle": {
+    "model": "BMW M8",
+    "controls": {
+      "throttleBrake": [
+        "W",
+        "S",
+        "ArrowUp",
+        "ArrowDown"
+      ],
+      "steer": [
+        "A",
+        "D",
+        "ArrowLeft",
+        "ArrowRight"
+      ],
+      "handbrakeDrift": "Space",
+      "nitroBoost": "Shift",
+      "exitEnterOnFoot": "F",
+      "cameraToggle": "C",
+      "headlights": "L"
+    }
+  },
+  "depots": [
+    {
+      "id": 1,
+      "name": "Aoyama Farm",
+      "zone": "Kasumi Valley Rural West",
+      "roadProfile": "Open agricultural straightaways & gentle sweepers"
+    },
+    {
+      "id": 2,
+      "name": "Kasumi Valley",
+      "zone": "Central Valley Floor",
+      "roadProfile": "Mid-speed S-curves with elevation transitions"
+    },
+    {
+      "id": 3,
+      "name": "Northern Highway",
+      "zone": "North Perimeter",
+      "roadProfile": "High-speed multi-lane nitro straightaways"
+    },
+    {
+      "id": 4,
+      "name": "East Line",
+      "zone": "Eastern Connector",
+      "roadProfile": "Fast valley link approaching mountain climb"
+    },
+    {
+      "id": 5,
+      "name": "Kitano Center",
+      "zone": "Urban Core",
+      "roadProfile": "Wide city avenue grid & 90-degree drift intersections"
+    },
+    {
+      "id": 6,
+      "name": "Shinmachi",
+      "zone": "Suburban District",
+      "roadProfile": "Mixed urban-to-valley transition roads"
+    },
+    {
+      "id": 7,
+      "name": "Asahi Pass",
+      "zone": "Eastern Mountain Pass",
+      "roadProfile": "Technical touge hairpins & scenic overlook"
+    }
+  ],
+  "weatherPresets": [
+    {
+      "ruLabel": "Ясно",
+      "enName": "Clear",
+      "roadWetness": 0.09,
+      "autoHeadlights": false,
+      "gpuReflectionLoad": "low"
+    },
+    {
+      "ruLabel": "Закат",
+      "enName": "Sunset",
+      "roadWetness": 0.12,
+      "autoHeadlights": false,
+      "gpuReflectionLoad": "medium"
+    },
+    {
+      "ruLabel": "Туман",
+      "enName": "Fog",
+      "roadWetness": 0.25,
+      "autoHeadlights": true,
+      "gpuReflectionLoad": "medium"
+    },
+    {
+      "ruLabel": "После дождя",
+      "enName": "After Rain",
+      "roadWetness": 0.68,
+      "autoHeadlights": false,
+      "gpuReflectionLoad": "high"
+    },
+    {
+      "ruLabel": "Синий час",
+      "enName": "Blue Hour",
+      "roadWetness": 0.3,
+      "autoHeadlights": true,
+      "gpuReflectionLoad": "medium"
+    },
+    {
+      "ruLabel": "Ливень",
+      "enName": "Downpour",
+      "roadWetness": 1,
+      "autoHeadlights": true,
+      "gpuReflectionLoad": "very-high"
+    }
+  ]
+}
